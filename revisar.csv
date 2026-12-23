@@ -1,0 +1,4 @@
+data,produto,quantidade,preco_unitario,loja
+2026-11-03,Mouse,10.0,45.5,loja_norte
+2026-11-03,Mouse,10.0,45.5,loja_norte
+2026-11-04,Monitor,,890.0,loja_sul
